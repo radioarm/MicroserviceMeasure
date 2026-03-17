@@ -1,0 +1,1 @@
+hanzo-cloud-system,hanzo-auth-client,hanzo-cloud-monitor,hanzo-starter-log,hanzo-demo-test,hanzo-gateway-server,hanzo-message-consumer-one,hanzo-cloud-common,hanzo-log-producer,hanzo-starter-kafka,hanzo-auth-center

@@ -1,0 +1,1 @@
+mall-search,mall-auth,mall-monitor,mall-common,mall-mbg,mall-admin,mall-demo,mall-gateway,mall-portal
