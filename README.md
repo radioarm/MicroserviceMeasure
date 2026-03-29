@@ -276,23 +276,21 @@ Follow the steps below to fully replicate the experimental results reported in t
 
 Clone or download the compiled bytecode for each of the 15 projects used in the study. Place each project's compiled microservices as sub-directories inside `data/<project-name>/`:
 
-| Project name (data directory)                 | GitHub repository                                                                                                                   |
-| --------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | --- |
-| `spring-boot-microservices`                   | [anilallewar/microservices-basics-spring-boot](https://github.com/anilallewar/microservices-basics-spring-boot)                     |
-| `E-Wallet-Service`                            | [sanjay035/E-Wallet-Service](https://github.com/sanjay035/E-Wallet-Service)                                                         |
-| `ancba`                                       | [anjoy8/ancba](https://github.com/anjoy8/ancba)                                                                                     |
-| `Ecommerce-website-Microservice-architecture` | [shivu2002a/Ecommerce-website-Microservice-architecture](https://github.com/shivu2002a/Ecommerce-website-Microservice-architecture) |
-| `Andante`                                     | [kacper1134/Andante](https://github.com/kacper1134/Andante)                                                                         |
-| `SuperBoot`                                   | [7040210/SuperBoot](https://github.com/7040210/SuperBoot)                                                                           |
-| `microservice-recruit`                        | [stalary/microservice-recruit](https://github.com/stalary/microservice-recruit)                                                     |
-| `light-reading-cloud`                         | [Zealon159/light-reading-cloud](https://github.com/Zealon159/light-reading-cloud)                                                   |
-| `spring-cloud-shop`                           | [SiGuiyang/spring-cloud-shop](https://github.com/SiGuiyang/spring-cloud-shop)                                                       |
-| `hanzo-cloud`                                 | [hanzoai/cloud](https://github.com/hanzoai/cloud)                                                                                   |
-| `springcloud-course`                          | [yudiandemingzi/spring-cloud-study](https://github.com/yudiandemingzi/spring-cloud-study)                                           |
-| `mall-swarm`                                  | [macrozheng/mall-swarm](https://github.com/macrozheng/mall-swarm)                                                                   |
-| `RuoYi-Cloud`                                 | [yangzongzhuan/RuoYi-Cloud](https://github.com/yangzongzhuan/RuoYi-Cloud)                                                           |
-| `mall-cloud-alibaba`                          | [mtcarpenter/mall-cloud-alibaba](https://github.com/mtcarpenter/mall-cloud-alibaba)                                                 |
-| `dolphin`                                     | [siwiwit/dolphin-platform](https://github.com/siwiwit/dolphin-platform)                                                             |     |
+- `spring-boot-microservices` — [anilallewar/microservices-basics-spring-boot](https://github.com/anilallewar/microservices-basics-spring-boot)
+- `E-Wallet-Service` — [sanjay035/E-Wallet-Service](https://github.com/sanjay035/E-Wallet-Service)
+- `ancba` — [anjoy8/ancba](https://github.com/anjoy8/ancba)
+- `Ecommerce-website-Microservice-architecture` — [shivu2002a/Ecommerce-website-Microservice-architecture](https://github.com/shivu2002a/Ecommerce-website-Microservice-architecture)
+- `Andante` — [kacper1134/Andante](https://github.com/kacper1134/Andante)
+- `SuperBoot` — [7040210/SuperBoot](https://github.com/7040210/SuperBoot)
+- `microservice-recruit` — [stalary/microservice-recruit](https://github.com/stalary/microservice-recruit)
+- `light-reading-cloud` — [Zealon159/light-reading-cloud](https://github.com/Zealon159/light-reading-cloud)
+- `spring-cloud-shop` — [SiGuiyang/spring-cloud-shop](https://github.com/SiGuiyang/spring-cloud-shop)
+- `hanzo-cloud` — [hanzoai/cloud](https://github.com/hanzoai/cloud)
+- `springcloud-course` — [yudiandemingzi/spring-cloud-study](https://github.com/yudiandemingzi/spring-cloud-study)
+- `mall-swarm` — [macrozheng/mall-swarm](https://github.com/macrozheng/mall-swarm)
+- `RuoYi-Cloud` — [yangzongzhuan/RuoYi-Cloud](https://github.com/yangzongzhuan/RuoYi-Cloud)
+- `mall-cloud-alibaba` — [mtcarpenter/mall-cloud-alibaba](https://github.com/mtcarpenter/mall-cloud-alibaba)
+- `dolphin` — [siwiwit/dolphin-platform](https://github.com/siwiwit/dolphin-platform)
 
 For each project, compile all microservices using:
 
